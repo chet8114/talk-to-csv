@@ -1,10 +1,3 @@
-Ayyy this is where it starts looking **real and professional** 😎
-Here’s a clean, recruiter-ready **README.md** you can drop straight into your GitHub repo.
-
-Just create a file called `README.md` and paste this 👇
-
----
-
 ## 📊 Talk to CSV using Gemini AI
 
 **AI-Powered Natural Language to SQL Data Explorer**
